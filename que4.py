@@ -1,6 +1,6 @@
-def Even(num):
-    Ans = 0
-    for i in range (2,num +1,2):
-        print(i, end = " ")
-result = int(input("Enter a number : "))
-Even(result)
+for i in range (2,11,2):        # using step size
+    print(i)
+
+for i in range(1,11):   #using if codition
+    if i % 2==0:
+        print(i)
