@@ -1,5 +1,7 @@
-def Table(num):
+def Table():
+    num = int(input(("enter a number : ")))
+    
     for i in range (1,11):
         print(num * i )
-result = int(input(("enter a number : ")))
-Table(result)
+
+Table()
